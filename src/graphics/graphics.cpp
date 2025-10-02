@@ -271,7 +271,9 @@ const Graphics::gres_t* Graphics::GetRes()
         {(char*)"1366x768",  1366,     768,      455,      256,      3,            true,       true },
         {(char*)"1440x900",  1440,     900,      480,      300,      3,            true,       true },
         {(char*)"1920x1080", 1920,     1080,     480,      270,      4,            true,       true },
-        {NULL, 0, 0, 0, 0, 0, false, false}
+        {(char*)"2000x1200", 2000,     1200,     500,      300,      4,            true,       true },
+		{(char*)"3840x2160", 3840,     2160,     384,      216,      10,           true,       true },
+	    {NULL, 0, 0, 0, 0, 0, false, false}
     };
 
     SDL_DisplayMode dm;

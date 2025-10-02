@@ -103,5 +103,8 @@ const BMFont::Glyph& BMFont::glyph(uint32_t codepoint)
 
 SDL_Texture* BMFont::atlas(uint32_t idx)
 {
+    if (idx < 0 || idx >= _atlases.size())
+        return nullptr;
+        
     return _atlases.at(idx);
 }
